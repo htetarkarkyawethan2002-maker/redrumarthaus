@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" role="img" aria-labelledby="title desc">
+  <title id="title">RedRum Art Haus</title>
+  <desc id="desc">A bold brutalist RedRum Art Haus logo in distressed red and black.</desc>
+  <defs>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.18" numOctaves="2" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="redClip">
+      <text x="410" y="245" text-anchor="middle" font-family="Impact, Haettenschweiler, 'Arial Black', sans-serif" font-size="238" font-weight="900" letter-spacing="-16" textLength="760" lengthAdjust="spacingAndGlyphs">REDRUM</text>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#rough)">
+    <text x="410" y="245" text-anchor="middle" fill="#e21b23" font-family="Impact, Haettenschweiler, 'Arial Black', sans-serif" font-size="238" font-weight="900" letter-spacing="-16" textLength="760" lengthAdjust="spacingAndGlyphs">REDRUM</text>
+    <g clip-path="url(#redClip)" fill="#b40c13" opacity="0.82">
+      <rect x="0" y="55" width="820" height="12"/><rect x="0" y="82" width="820" height="6"/>
+      <rect x="0" y="105" width="820" height="9"/><rect x="0" y="132" width="820" height="5"/>
+      <rect x="0" y="151" width="820" height="12"/><rect x="0" y="178" width="820" height="7"/>
+      <rect x="0" y="201" width="820" height="11"/><rect x="0" y="225" width="820" height="6"/>
+      <rect x="0" y="246" width="820" height="10"/><rect x="0" y="271" width="820" height="7"/>
+    </g>
+    <g fill="#f5f2ee" opacity="0.78">
+      <rect x="0" y="69" width="820" height="5"/><rect x="0" y="119" width="820" height="4"/>
+      <rect x="0" y="164" width="820" height="5"/><rect x="0" y="188" width="820" height="4"/>
+      <rect x="0" y="217" width="820" height="5"/><rect x="0" y="260" width="820" height="4"/>
+    </g>
+  </g>
+
+  <text x="410" y="390" text-anchor="middle" fill="#080808" font-family="Impact, Haettenschweiler, 'Arial Black', sans-serif" font-size="150" font-weight="900" letter-spacing="-7" textLength="705" lengthAdjust="spacingAndGlyphs">ART HAUS</text>
+</svg>
